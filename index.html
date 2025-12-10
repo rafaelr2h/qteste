@@ -1,0 +1,1666 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QRomaneio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-div">
+      <div class="titulo">
+        <span class="fs-2 text-wrapper">ROMANEIO</span>
+        <span class="badge text-bg-secondary">Complementar</span>
+      </div>
+    </div>
+    <img src="img/Logo_Qentrega.svg" alt="Logo Qentrega" srcset="">
+    <div class="header-div2 d-flex gap-4">
+      <div class="">
+        <div class="d-flex justify-content-end gap-2">
+          <span class="text-data-compartilhada text-end">Tutor</span>
+          <span class="text-lista-compartilhada"> | </span>
+          <span class="text-lista-compartilhada text-end fw-bold">Dhiogo Batista</span>
+        </div>
+        <div class="d-flex justify-content-end gap-2">
+          <span class="text-data-compartilhada text-end">Veículo</span>
+          <span class="text-lista-compartilhada"> | </span>
+          <span class="text-lista-compartilhada text-end fw-bold">Van Furgão</span>
+        </div>
+      </div>
+      <div class="">
+        <div class="d-flex justify-content-end gap-2">
+          <span class="text-data-compartilhada text-end">Motorista</span>
+          <span class="text-lista-compartilhada"> | </span>
+          <span class="text-lista-compartilhada text-end fw-bold">Eduardo de Paula</span>
+        </div>
+        <div class="d-flex justify-content-end gap-2">
+          <span class="text-data-compartilhada text-end">Placa</span>
+          <span class="text-lista-compartilhada"> | </span>
+          <span class="text-lista-compartilhada text-end fw-bold">MLJ2F85</span>
+        </div>
+      </div>
+    </div>
+  </header>
+  <hr>
+  <div class="d-flex justify-content-between">
+    <div class="numero-romaneio">
+      <span class="text-romaneio">U6259#1716801750841</span>
+      <span class="separator">|</span>
+      <a href="">Copiar
+        <span class="material-symbols-rounded fs-6 align-middle">content_copy</span>
+      </a>
+    </div>
+    <div class="numero-romaneio">
+      <span class="text-romaneio">123456789123456789</span>
+      <span class="separator">|</span>
+      <span class="text-lista-compartilhada">Requisição de Compra</span>
+    </div>
+  </div>
+  <hr>
+
+  <!-- <button class="btn collapsible justify-content-between d-flex mt-3 align-items-center" type="button" data-bs-toggle="collapse" data-bs-target="#reservaViagem"
+    aria-expanded="false" aria-controls="reservaViagem">
+    <div>
+      <span class="text-wrapper">EXPEDIENTE RESUMO</span>
+      <span class="div">(intenção)</span>
+    </div>
+    <nav style="--bs-breadcrumb-divider: '•'" aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><span>Em Execução</span></li>
+        <li class="breadcrumb-item"><span>Manuseando</span></li>
+        <li class="breadcrumb-item"><span>Ocupado</span></li>
+        <li class="breadcrumb-item active"><span>Concluído</span></li>
+        <li class="breadcrumb-item"><span>Faturado</span></li>
+        <li class="breadcrumb-item"><span>Liquidado</span></li>
+      </ol>
+    </nav>
+    <div class="pedido-compra">
+      <span class="text-wrapper-3 align-middle">11/04/2025</span>
+      <span class="text-wrapper-4 align-middle">|</span>
+      <span class="text-wrapper-5 align-middle">Pagamento</span>
+      <span class="material-symbols-rounded align-middle collapsible-icon">
+        keyboard_arrow_up
+      </span>
+    </div>
+  </button> -->
+
+  <div class="mt-3 d-flex justify-content-between gap-2">
+    <div class="secao-etapa p-1 d-flex align-items-center rounded">
+      <span class="fw-bold align-middle">Status</span>
+    </div>
+    <div class="d-flex align-items-center barra-progresso pt-2 pb-2" style="width: 100%">
+      <div class="d-flex p-1 icone-agendado">
+        <span class="material-symbols-rounded">calendar_clock</span>
+        <span class="icone-label fw-bold text-start">Agendado</span>
+        <span class="icone-data text-start">31/07/24 10:30:58</span>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Segment one" aria-valuenow="100" aria-valuemin="0"
+        aria-valuemax="100" style="width: 17.4%">
+        <div class="progress-bar agendado-executando" style="width: 100%"></div>
+      </div>
+      <div class="d-flex p-1 icone-executando">
+        <span class="material-symbols-rounded">delivery_truck_speed</span>
+        <span class="icone-label fw-bold text-start">Executado</span>
+        <span class="icone-data text-start">31/07/24 10:30:58</span>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Segment two" aria-valuenow="100" aria-valuemin="0"
+        aria-valuemax="100" style="width: 37.2%">
+        <div class="progress-bar executando-concluido" style="width: 100%"></div>
+      </div>
+      <div class="d-flex p-1 icone-concluido">
+        <span class="material-symbols-rounded">check_circle</span>
+        <span class="icone-label fw-bold text-start">Concluído</span>
+        <span class="icone-data text-start">31/07/24 10:30:58</span>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Segment three" aria-valuenow="100" aria-valuemin="0"
+        aria-valuemax="100" style="width: 17.4%">
+        <div class="progress-bar concluido-faturado" style="width: 100%"></div>
+      </div>
+      <div class="d-flex p-1 icone-faturado">
+        <span class="material-symbols-rounded">paid</span>
+        <span class="icone-label fw-bold text-start">Faturado</span>
+        <span class="icone-data text-start">31/07/24</span>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Segment four" aria-valuenow="100" aria-valuemin="0"
+        aria-valuemax="100" style="width: 6.2%">
+        <div class="progress-bar faturado-banco" style="width: 100%"></div>
+      </div>
+      <div class="d-flex p-1 icone-banco">
+        <span class="material-symbols-rounded">account_balance</span>
+      </div>
+      <div class="progress" role="progressbar" aria-label="Segment five" aria-valuenow="100" aria-valuemin="0"
+        aria-valuemax="100" style="width: 6.2%">
+        <div class="progress-bar banco-liquidado" style="width: 100%"></div>
+      </div>
+      <div class="d-flex p-1 icone-liquidado">
+        <span class="material-symbols-rounded">paid</span>
+        <span class="icone-label fw-bold text-end">Liquidado</span>
+        <span class="icone-data text-end">31/07/24</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-2 d-flex justify-content-between gap-2">
+    <div class="secao-etapa d-flex align-items-center rounded">
+      <span class="fw-bold align-middle">Veredito</span>
+    </div>
+    <div class="d-flex justify-content-between w-100 radio-group">
+      <div class="w-100 d-flex align-items-center gap-1 radio-orcado">
+        <input type="radio" class="btn-check" name="options-base" id="option1" autocomplete="off" disabled>
+        <label class="btn btn-outline-secondary btn-sm" for="option1">Motorista</label>
+
+        <input type="radio" class="btn-check" name="options-base" id="option2" autocomplete="off" disabled checked>
+        <label class="btn btn-outline-secondary btn-sm" for="option2">Placa</label>
+      </div>
+      <div class="w-100 d-flex align-items-center gap-1 radio-previsto">
+        <input type="radio" class="btn-check" name="options-base2" id="option3" autocomplete="off" disabled>
+        <label class="btn btn-outline-secondary btn-sm" for="option3">Em execução</label>
+
+        <input type="radio" class="btn-check" name="options-base2" id="option4" autocomplete="off" disabled checked>
+        <label class="btn btn-outline-secondary btn-sm" for="option4">Deslocando</label>
+
+        <input type="radio" class="btn-check" name="options-base2" id="option5" autocomplete="off" disabled>
+        <label class="btn btn-outline-secondary btn-sm" for="option5">Ocupado</label>
+      </div>
+      <div class="w-100 d-flex align-items-center gap-1 radio-realizado">
+        <input type="radio" class="btn-check" name="options-base3" id="option6" autocomplete="off" disabled checked>
+        <label class="btn btn-outline-secondary btn-sm" for="option6">Finalizado</label>
+
+        <input type="radio" class="btn-check" name="options-base3" id="option7" autocomplete="off" disabled>
+        <label class="btn btn-outline-secondary btn-sm" for="option7">Expirado</label>
+      </div>
+      <div class="w-100 d-flex align-items-center gap-1 radio-diferenca">
+        <input type="radio" class="btn-check" name="options-base4" id="option8" autocomplete="off" disabled checked>
+        <label class="btn btn-outline-secondary btn-sm" for="option8">Está Vazio</label>
+
+        <input type="radio" class="btn-check" name="options-base4" id="option9" autocomplete="off" disabled>
+        <label class="btn btn-outline-secondary btn-sm" for="option9">Ocupado com desconto</label>
+      </div>
+      <div class="w-100 d-flex align-items-center gap-1 radio-faturado">
+        <input type="radio" class="btn-credito btn-check" name="options-base5" id="option10" autocomplete="off"
+          disabled>
+        <label class="btn btn-outline-secondary btn-sm" for="option10">Crédito</label>
+
+        <input type="radio" class="btn-debito btn-check" name="options-base5" id="option11" autocomplete="off" disabled>
+        <label class="btn btn-outline-secondary btn-sm" for="option11">Débito</label>
+
+        <input type="radio" class="btn-liquidado btn-check" name="options-base5" id="option12" autocomplete="off"
+          disabled checked>
+        <label class="btn btn-outline-secondary btn-sm" for="option12">Data da Liquidação</label>
+      </div>
+    </div>
+  </div>
+  <div class="collapse show mt-2 d-flex" id="reservaViagem">
+    <div class="secao-etapa p-1 d-flex align-items-center rounded">
+      <span class="fw-bold align-middle">Etapas</span>
+    </div>
+    <table class="table table-sm table-borderless tabelaEtapas" id="tabelaEtapa">
+      <colgroup>
+        <col class="bg-white col-orcado" />
+        <col class="bg-white col-previsto" />
+        <col class="bg-white col-realizado" />
+        <col class="col-diferenca" />
+        <col class="bg-white col-finalizado" />
+      </colgroup>
+      <thead>
+        <tr>
+          <th scope="col">
+            <div class="d-flex align-middle justify-content-between">
+              <span class="fs-6 fw-bold">Orçado / Preparação</span>
+              <span class="material-symbols-rounded">target</span>
+            </div>
+            <span class="fw-medium td-span"><b>Requisição</b> de Compra</span>
+            <hr>
+          </th>
+          <th scope="col">
+            <div class="d-flex align-middle justify-content-between">
+              <span class="fs-6 fw-bold">Previsto / Programação</span>
+              <span class="material-symbols-rounded">token</span>
+            </div>
+            <span class="fw-medium td-span"><b>Pedido</b> de Compra</span>
+            <hr>
+          </th>
+          <th scope="col">
+            <div class="d-flex align-middle justify-content-between">
+              <span class="fs-6 fw-bold">Realizado / Produção</span>
+              <span class="material-symbols-rounded">task</span>
+            </div>
+            <span class="fw-medium td-span"><b>Pedido</b> de Compra</span>
+            <hr>
+          </th>
+          <th scope="col">
+            <div class="d-flex align-middle justify-content-between">
+              <span class="fs-6 fw-bold">Diferença</span>
+              <span class="material-symbols-rounded">difference</span>
+            </div>
+            <span class="fw-medium td-span">Previsto x Realizado</span>
+            <hr>
+          </th>
+          <th scope="col">
+            <div class="d-flex align-middle justify-content-between">
+              <span class="fs-6 fw-bold">Faturado / Liquidado</span>
+              <span class="material-symbols-rounded">paid</span>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-medium td-span"><b>Fatura</b> de Compra</span>
+              <span class="fw-medium th-subtitulo">Considerado o menor valor</span>
+            </div>
+            <hr>
+          </th>
+        </tr>
+      </thead>
+
+      <tbody class="">
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data do Evento</span><br />
+            <span class="fw-bold td-span">31/07/24 10:30:58</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data do Pedido</span><br />
+            <span class="fw-bold td-span">2024-08-30 00:42:58</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data do Pedido Realizado</span><br />
+            <span class="fw-bold td-span">2024-09-24 07:58:59</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data da Análise</span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <!-- <td class="align-bottom text-end">
+            <span class="fw-bold td-span cor-veredito">-</span>
+          </td> -->
+          <td>
+            <div class="d-flex justify-content-between">
+              <div>
+                <span class="text-uppercase fw-medium th-subtitulo text-start d-flex justify-content-start">Data da
+                  Fatura</span>
+                <span class="fw-bold td-span">-</span>
+              </div>
+              <div>
+                <span class="text-uppercase fw-medium th-subtitulo text-end d-flex justify-content-end">Ordem de
+                  Pagamento</span>
+                <span class="td-span">123456789145456789</span>
+              </div>
+
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <th class="fw-bold th-titulo">Demanda</th>
+          <th class="fw-bold th-titulo">Demanda</th>
+          <th class="fw-bold th-titulo">Demanda</th>
+          <th class="fw-bold th-titulo">Demanda</th>
+          <th class="fw-bold th-titulo">Demanda</th>
+        </tr>
+        <tr>
+          <td class="p-2">
+            <div class="bg-orcado rounded p-1">
+              <div class="d-flex justify-content-between">
+                <span class="fw-bold td-span"></span>
+                <span class="td-span"></span>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span class="fw-normal td-span"></span>
+                <span class="fw-normal td-span"></span>
+              </div>
+            </div>
+          </td>
+          <td class="p-2">
+            <div class="bg-previsto rounded p-1">
+              <div class="d-flex justify-content-between">
+                <span class="fw-bold td-subtitulo"></span>
+                <span class="td-subtitulo"></span>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span class="fw-normal td-span"></span>
+                <span class="fw-normal td-span"></span>
+              </div>
+            </div>
+          </td>
+          <td class="p-2">
+            <div class="bg-realizado rounded p-1">
+              <div class="d-flex justify-content-between">
+                <span class="fw-bold td-subtitulo">Tempo Deslocamento</span>
+                <span class="fw-bold td-subtitulo">%</span>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span class="fw-normal td-span">Fora do Prazo</span>
+                <span class="fw-normal td-span">100,00</span>
+              </div>
+            </div>
+          </td>
+          <td class="p-2">
+            <div class="bg-diferenca rounded p-1">
+              <div class="d-flex justify-content-between">
+                <span class="fw-bold td-subtitulo">Notas Fiscais e Solicitações de Retiradas</span>
+                <span class="fw-bold td-subtitulo">%</span>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span class="fw-normal td-span">Desempenho</span>
+                <span class="fw-normal td-span">100,00</span>
+              </div>
+            </div>
+          </td>
+          <td class="p-2">
+            <div class="bg-faturado rounded p-1">
+              <div class="d-flex justify-content-between">
+                <span class="fw-bold td-subtitulo">Data de Vencimento</span>
+                <span class="fw-bold td-subtitulo text-end">Data de Liquidação</span>
+              </div>
+              <div class="d-flex justify-content-between">
+                <span class="fw-normal td-span">2024-09-12</span>
+                <span class="fw-normal td-span">2024-09-12</span>
+              </div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Fonte Emissora</span><br />
+            <span class="fw-bold td-span">Ciência de Dados</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Fonte Emissora</span><br />
+            <span class="fw-bold td-span">QAgenda</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Fonte Emissora</span><br />
+            <span class="fw-bold td-span">QRota</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Fonte Emissora</span><br />
+            <span class="fw-bold td-span">BOT Vazio (Bip Out)</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Fonte Emissora</span><br />
+            <span class="fw-bold td-span">ERP (BOT Ordem)</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Item Genérico</span><br />
+            <span class="fw-bold td-span">Intra</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Item Genérico</span><br />
+            <span class="fw-bold td-span">Intra</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Item Genérico</span><br />
+            <span class="fw-bold td-span">Intra</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Item Genérico</span><br />
+            <span class="fw-bold td-span">Intra</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Item Genérico</span><br />
+            <span class="fw-bold td-span">Intra</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tarifa</span><br />
+            <span class="fw-bold td-span">Van Furgão</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tarifa</span><br />
+            <span class="fw-bold td-span">Van Furgão</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tarifa</span><br />
+            <span class="fw-bold td-span">Van Furgão</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tarifa</span><br />
+            <span class="fw-bold td-span">Van Furgão</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tarifa</span><br />
+            <span class="fw-bold td-span">Van Furgão</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">ID Viagem</span><br />
+            <span class="fw-bold td-span">Não Aplicável</span>
+            <hr>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">ID Viagem</span><br />
+            <span class="fw-bold td-span">QA21354ZK2</span>
+            <hr>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">ID Viagem</span><br />
+            <span class="fw-bold td-span">QA21354ZK2</span>
+            <hr>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">ID Viagem</span><br />
+            <span class="fw-bold td-span">QA21354ZK2</span>
+            <hr>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">ID Viagem</span><br />
+            <span class="fw-bold td-span">QA21354ZK2</span>
+            <hr>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Origem</b></span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">POAZ</span>
+            </div>
+            <span class="fw-normal td-span">Porto Alegre - RS</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Origem</b></span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">POAZ</span>
+            </div>
+            <span class="fw-normal td-span">Porto Alegre - RS</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Origem</b></span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">POAZ</span>
+            </div>
+            <span class="fw-normal td-span">Porto Alegre - RS</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Origem</b></span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Origem</b></span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Dentro do alvo</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Paradas</span><br />
+            <span class="fw-bold td-span">8</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Paradas</span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Paradas</span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Paradas</span><br />
+            <div class="bot-maior d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">add_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+            <teste>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Paradas</span><br />
+            <span class="fw-bold td-span">Fora do alvo</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Destino</b></span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">FLNZ</span>
+            </div>
+            <span class="fw-normal td-span">Florianópolis - SC</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Destino</b></span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">FLNZ</span>
+            </div>
+            <span class="fw-normal td-span">Florianópolis - SC</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Destino</b></span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">FLNZ</span>
+            </div>
+            <span class="fw-normal td-span">Florianópolis - SC</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Destino</b></span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+            <span class="fw-normal td-span">Florianópolis - SC</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">HUB <b>Destino</b></span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Dentro do alvo</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso</b></span><br />
+            <span class="fw-bold td-span">465 km</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso</b></span><br />
+            <span class="fw-bold td-span">465 km</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso</b></span><br />
+            <span class="fw-bold td-span">213,73 km</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso</b></span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso</b></span><br />
+            <span class="fw-bold td-span">Dentro do alvo</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso RETORNO</b></span><br />
+            <span class="fw-bold td-span">465 km</span>
+            <hr>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso RETORNO</b></span><br />
+            <span class="fw-bold td-span">465 km</span>
+            <hr>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso RETORNO</b></span><br />
+            <span class="fw-bold td-span">213,73 km</span>
+            <hr>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso RETORNO</b></span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+            <hr>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Distância <b>Percurso RETORNO</b></span><br />
+            <span class="fw-bold td-span">Dentro do alvo</span>
+            <hr>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data da <b>Viagem</b></span><br />
+            <span class="fw-bold td-span">16/09/2024</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data da <b>Viagem</b></span><br />
+            <span class="fw-bold td-span">16/09/2024</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data da <b>Viagem</b></span><br />
+            <span class="fw-bold td-span">16/09/2024</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data da <b>Viagem</b></span><br />
+            <div class="bot-menor d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">do_not_disturb_on</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data da <b>Viagem</b></span><br />
+            <span class="fw-bold td-span">Dentro do prazo</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Turno</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">00:00 às 05:59</span>
+              <span class="fw-bold td-span">C</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Turno</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">00:00 às 05:59</span>
+              <span class="fw-bold td-span">C</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Turno</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">18:00 às 23:59</span>
+              <span class="fw-bold td-span">B</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Turno</span><br />
+            <div class="bot-maior d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">add_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Turno</span><br />
+            <span class="fw-bold td-span">Fora do prazo</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo <b>Deslocamento</b></span><br />
+            <span class="fw-bold td-span">05:38:00</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo <b>Deslocamento</b></span><br />
+            <span class="fw-bold td-span">05:38:00</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo <b>Deslocamento</b></span><br />
+            <span class="fw-bold td-span">05:27:14</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo <b>Deslocamento</b></span><br />
+            <div class="bot-menor d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">do_not_disturb_on</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo <b>Deslocamento</b></span><br />
+            <span class="fw-bold td-span">Dentro do prazo</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada</b></span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada</b></span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada</b></span><br />
+            <span class="fw-bold td-span">00:15:00</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada</b></span><br />
+            <span class="fw-bold td-span">00:15:00</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada</b></span><br />
+            <span class="fw-bold td-span">Dentro do prazo</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada (Fora do alvo)</b></span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada (Fora do alvo)</b></span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada (Fora do alvo)</b></span><br />
+            <span class="fw-bold td-span">00:15:00</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada (Fora do alvo)</b></span><br />
+            <span class="fw-bold td-span">00:15:00</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Total <b>Parada (Fora do alvo)</b></span><br />
+            <span class="fw-bold td-span">Dentro do prazo</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Médio <b>Selo</b></span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Médio <b>Selo</b></span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Médio <b>Selo</b></span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Médio <b>Selo</b></span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tempo Médio <b>Selo</b></span><br />
+            <span class="fw-bold td-span">Dentro do prazo</span>
+          </td>
+        </tr>
+        <tr>
+          <th class="fw-bold th-titulo">Equipamentos</th>
+          <th class="fw-bold th-titulo">Equipamentos</th>
+          <th class="fw-bold th-titulo">Equipamentos</th>
+          <th class="fw-bold th-titulo">Equipamentos</th>
+          <th class="fw-bold th-titulo">Equipamentos</th>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Documento Fiscal</span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Documento Fiscal</span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Documento Fiscal</span><br />
+            <span class="fw-bold td-span">5</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Documento Fiscal</span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Documento Fiscal</span><br />
+            <span class="fw-bold td-span">Dentro ou Fora da quantidade</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Volumetria</span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Volumetria</span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Volumetria</span><br />
+            <span class="fw-bold td-span">213</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Volumetria</span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Volumetria</span><br />
+            <span class="fw-bold td-span">Dentro ou Fora da volumetria</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Demanda <b>Total (m³)</b></span><br />
+            <span class="fw-bold td-span">15</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Capacidade <b>Total (m³)</b></span><br />
+            <span class="fw-bold td-span">11</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Ocupação <b>Total (m³)</b></span><br />
+            <span class="fw-bold td-span">6,1415</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Ociosidade <b>(m³)</b></span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Ocupação <b>(m³)</b></span><br />
+            <span class="fw-bold td-span">Dentro ou Fora da cubagem</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Demanda <b>Total (kg)</b></span><br />
+            <span class="fw-bold td-span">2.000</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Capacidade <b>Total (kg)</b></span><br />
+            <span class="fw-bold td-span">1.350</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Ocupação <b>Total (kg)</b></span><br />
+            <span class="fw-bold td-span">1.267,45</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Ociosidade <b>(kg)</b></span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Ocupação <b>(kg)</b></span><br />
+            <span class="fw-bold td-span">Dentro ou Fora do peso</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Quantidade de <b>Veículos</b></span><br />
+            <span class="fw-bold td-span">2</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Quantidade de <b>Veículos</b></span><br />
+            <span class="fw-bold td-span">1</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Quantidade de <b>Veículos</b></span><br />
+            <span class="fw-bold td-span">1</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Quantidade de <b>Veículos</b></span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Quantidade de <b>Veículos</b></span><br />
+            <span class="fw-bold td-span">Dentro ou Fora da quantidade</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Modelo</span><br />
+            <span class="fw-bold td-span">Van Furgão</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Modelo</span><br />
+            <span class="fw-bold td-span">Van Furgão</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Modelo</span><br />
+            <span class="fw-bold td-span">Van Furgão</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Modelo</span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Modelo</span><br />
+            <span class="fw-bold td-span">Dentro do modelo</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Placa</span><br />
+            <span class="fw-bold td-span">-</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Placa</span><br />
+            <span class="fw-bold td-span">MLJ2F85</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Placa</span><br />
+            <span class="fw-bold td-span">MLJ2F85</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Placa</span><br />
+            <div class="bot-valido d-flex justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT Individual</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Placa</span><br />
+            <span class="fw-bold td-span">Placa igual</span>
+          </td>
+        </tr>
+
+        <th class="fw-bold th-titulo">Pessoas</th>
+        <th class="fw-bold th-titulo">Pessoas</th>
+        <th class="fw-bold th-titulo">Pessoas</th>
+        <th class="fw-bold th-titulo">Pessoas</th>
+        <th class="fw-bold th-titulo">Pessoas</th>
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tutor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span"></span>
+              <span class="td-span"></span>
+            </div>
+            <div class="d-flex justify-content-between">
+              <span class="fw-normal td-span"></span>
+              <span class="fw-normal td-span"></span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tutor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Eduardo da Silva</span>
+              <span class="td-span">(19) 998765-4321</span>
+            </div>
+            <div class="d-flex justify-content-between">
+              <span class="fw-normal td-span">14.215.369/0001-00</span>
+              <span class="fw-normal td-span">CPSZ (00) 0 0000-0000</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tutor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Eduardo da Silva</span>
+              <span class="td-span">(19) 998765-4321</span>
+            </div>
+            <div class="d-flex justify-content-between">
+              <span class="fw-normal td-span">14.215.369/0001-00</span>
+              <span class="fw-normal td-span"></span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Auditor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">BOT Contestação</span>
+            </div>
+            <div class="d-flex justify-content-between">
+              <span class="fw-normal td-span">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Tutor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Eduardo da Silva</span>
+              <span class="td-span">(19) 998765-4321</span>
+            </div>
+            <div class="d-flex justify-content-between">
+              <span class="fw-normal td-span">14.215.369/0001-00</span>
+              <span class="fw-normal td-span"></span>
+            </div>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Programador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Lucas Macedo</span>
+              <span class="td-span">(19) 998765-4321</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-12 00:30</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Programador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Lucas Macedo</span>
+              <span class="td-span">(19) 998765-4321</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-12 00:30</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Programador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Lucas Macedo</span>
+              <span class="td-span">(19) 998765-4321</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-12 00:30</span>
+          </td>
+          <td>
+            <span class="fw-bold td-contestado">Contestado?</span>
+            <div class="bot-valido d-flex align-items-center justify-content-between">
+              <span class="fw-bold">Sim</span>
+              <span class="fw-bold">BOT</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Programador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Lucas Macedo</span>
+              <span class="td-span">(19) 998765-4321</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-12 00:30</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Portador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span"></span>
+              <span class="td-span"></span>
+            </div>
+            <span class="fw-normal td-span"></span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Portador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Dhiogo Batista</span>
+              <span class="td-span">(19) 998765-4321</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-12 00:42</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Portador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Dhiogo Batista</span>
+              <span class="td-span">(19) 998765 - 4321</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-12 00:42</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Auditor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">BOT Coletivo</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-12 00:42</span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Portador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Dhiogo Batista</span>
+              <span class="td-span">(19) 998765 - 4321</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-12 00:42</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Auditor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span"></span>
+              <span class="td-span"></span>
+            </div>
+            <span class="fw-normal td-span"></span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Auditor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span"></span>
+              <span class="td-span"></span>
+            </div>
+            <span class="fw-normal td-span"></span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Auditor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span"></span>
+              <span class="td-span"></span>
+            </div>
+            <span class="fw-normal td-span"></span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Data</span><br />
+            <div class="bot-invalido d-flex align-items-center justify-content-between">
+              <span class="material-symbols-rounded fs-6">cancel</span>
+              <span class="fw-bold">BOT</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+            <span class="text-uppercase fw-medium th-subtitulo">Placa</span><br />
+            <div class="bot-invalido d-flex align-items-center justify-content-between">
+              <span class="material-symbols-rounded fs-6">cancel</span>
+              <span class="fw-bold">BOT</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Auditor</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">BOT Faturado</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-13 18:52</span>
+          </td>
+        </tr>
+
+        <tr>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Pagador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span"></span>
+              <span class="td-span"></span>
+            </div>
+            <span class="fw-normal td-span"></span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Pagador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span"></span>
+              <span class="td-span"></span>
+            </div>
+            <span class="fw-normal td-span"></span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Pagador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span"></span>
+              <span class="td-span"></span>
+            </div>
+            <span class="fw-normal td-span"></span>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Selo</span><br />
+            <div class="bot-valido d-flex align-items-center justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+            <span class="text-uppercase fw-medium th-subtitulo">Serviço</span><br />
+            <div class="bot-valido d-flex align-items-center justify-content-between">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Pagador</span><br />
+            <div class="d-flex justify-content-between">
+              <span class="fw-bold td-span">Gabriel Azevedo</span>
+              <span class="td-span">(19) 998765 - 4321</span>
+            </div>
+            <span class="fw-normal td-span">2024-09-13 18:52</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+          <td></td>
+          <td></td>
+          <td>
+            <span class="text-uppercase fw-medium th-subtitulo">Dia da Semana</span><br />
+            <div class="bot-valido d-flex align-items-center justify-content-between gap-1">
+              <span class="material-symbols-rounded fs-6">check_circle</span>
+              <span class="fw-bold">BOT</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+            <span class="text-uppercase fw-medium th-subtitulo">Portador</span><br />
+            <div class="bot-invalido d-flex align-items-center justify-content-between gap-1">
+              <span class="material-symbols-rounded fs-6">cancel</span>
+              <span class="fw-bold">BOT</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+            <span class="text-uppercase fw-medium th-subtitulo">Tutor</span><br />
+            <div class="bot-invalido d-flex align-items-center justify-content-between gap-1">
+              <span class="material-symbols-rounded fs-6">cancel</span>
+              <span class="fw-bold">BOT</span>
+              <span class="fw-medium">2024-09-13 18:52</span>
+            </div>
+          </td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ROMANEIOS -->
+  <button class="btn collapsible justify-content-between d-flex mt-3 align-items-center collapsible-romaneios" type="button" data-bs-toggle="collapse"
+    data-bs-target="#romaneio" aria-expanded="false" aria-controls="romaneio">
+    <div class="w-25 d-flex justify-content-start align-items-center gap-1">
+      <span class="text-wrapper">ROMANEIOS</span>
+      <span class="div">(Deslocamento)</span>
+    </div>
+
+    <div class="pedido-compra w-25 d-flex justify-content-end align-items-center gap-1"> <!--ALTERADO-->
+      <span class="material-symbols-rounded align-middle collapsible-icon">
+        keyboard_arrow_up
+      </span>
+    </div>
+  </button>
+
+  <div class="collapse show mt-3 lista rounded" id="romaneio">
+    <nav>
+      <div class="nav nav-tabs" id="nav-tab" role="tablist">
+        <button class="nav-link active" id="nav-home-tab" data-bs-toggle="tab" data-bs-target="#nav-home" type="button"
+          role="tab" aria-controls="nav-home" aria-selected="true">Transferência <span
+            class="badge text-bg-secondary align-middle">U6259#1716801750841</span></button>
+        <button class="nav-link" id="nav-profile-tab" data-bs-toggle="tab" data-bs-target="#nav-profile" type="button"
+          role="tab" aria-controls="nav-profile" aria-selected="false">Entrega <span
+            class="badge text-bg-secondary align-middle">U6259#1716801750841</span></button>
+        <button class="nav-link" id="nav-contact-tab" data-bs-toggle="tab" data-bs-target="#nav-contact" type="button"
+          role="tab" aria-controls="nav-contact" aria-selected="false">Coleta <span
+            class="badge text-bg-secondary align-middle">U6259#1716801750841</span></button>
+      </div>
+    </nav>
+    <div class="tab-content card card-lista p-1" id="nav-tabContent">
+      <div class="tab-pane fade show active" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab" tabindex="0">
+        <!-- LISTA -->
+        <button class="btn btn-sm btn-outline btn-outline-lista collapsible justify-content-between w-100 d-flex mt-3 align-items-center collapsible-lista" type="button" data-bs-toggle="collapse"
+          data-bs-target="#lista" aria-expanded="false" aria-controls="lista">
+          <div class="w-25 d-flex justify-content-start align-items-center gap-1">
+            <span class="text-wrapper">LISTA</span>
+          </div>
+          <nav style="--bs-breadcrumb-divider: '•'" aria-label="breadcrumb"
+            class="w-25 d-flex justify-content-center align-items-center gap-1">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item"><span>Ocupado</span></li>
+              <li class="breadcrumb-item active"><span>Vazio</span></li>
+            </ol>
+          </nav>
+          <div class="pedido-compra w-25 d-flex justify-content-end align-items-center gap-1">
+            <span class="text-wrapper-5 align-middle">Desempenho</span>
+            <span class="text-wrapper-3 align-middle">100%</span>
+            <span class="material-symbols-rounded align-middle collapsible-icon">
+              keyboard_arrow_up
+            </span>
+          </div>
+        </button>
+
+        <div class="collapse show mt-3 lista rounded" id="lista">
+          <div class="overflow-auto h-auto pb-1 mt-3">
+            <table class="table table-sm table-bordered rounded tabela-lista h-auto">
+              <thead>
+                <tr>
+                  <th class="align-top text-end">ID</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="Parada">
+                    Prd</th> <!--ALTERADO-->
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Otimização</b> <br> Otimização das paradas agrupadas pelo QRotas.">
+                    Otm</th> <!--ALTERADO-->
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Baixa</b> <br> Sequência em que foi realizada a baixa da NF.">
+                    Bxa</th> <!--ALTERADO-->
+                  <th class="align-top text-start" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Atividade</b> <br> Etapa operacional do processo logístico, como Coleta, Transferência, Entrega, Troca, Reversa ou Devolução.">
+                    Atividade</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Nº Doc</b> <br> Número do Documento fiscal do tomador vinculado ao volume.">
+                    Nº Doc</th>
+                  <th class="align-top text-start" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Doc. Fiscal</b> <br> Tipo de documento do Tomador que vinculado ao volume.">
+                    Doc. Fiscal</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>DC</b> <br> Número do Documento interno Declaração de Conteúdo.">
+                    DC</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Volume</b> <br> Número único do volume dentro do grupo de volumes.">
+                    Vol.</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Total</b> <br> Número Total de volumes declarados no Documento Fiscal.">
+                    Total</th>
+                  <!-- <th class="align-top text-center" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                  data-bs-title="<b>Orçado</b> <br> Identifica se o Selo foi gerado.">
+                  Orç</th>
+                <th class="align-top text-center" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                  data-bs-title="<b>Previsto</b> <br> Quando há passagem pelo portal.">
+                  Prv</th>
+                <th class="align-top text-center" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                  data-bs-title="<b>Realizado</b> <br> Está dentro do romaneio, através do Qrota com a evidência do Bip-In e Bip-Out.">
+                  Rlz</th> -->
+                  <th class="align-top text-start" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Ordem de Coleta</b> <br> Código da Ordem de Coleta (antigo código SR). Identificador do volume.">
+                    Ordem Coleta</th>
+                  <th class="align-top text-start" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Selo de Entrega</b> <br> Código do Selo de Entrega. Identificador do volume.">
+                    Selo Entrega</th>
+                  <th class="align-top text-end">Container</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Peso (kg)</b> <br> Peso cubado do volume único após medição no portal.">
+                    Peso (kg)</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Dimensionado (m³)</b> <br> Tamanho do volume: altura x largura x comprimento.">
+                    Dim (m³)</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Ocupação (%)</b> <br> Relação entre o espaço do equipamento e o tamanho do volume.">
+                    Ocup. (%)</th>
+                  <th class="align-top text-start" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>BIP</b> <br> Confirmação de Leitura do Selo.">
+                    BIP</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>BIP (IN)</b> <br> Registro da data, hora e aplicativo de posse do volume pelo personagem.">
+                    BIP (IN)</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>BIP (OUT)</b> <br> Registro da data, hora e aplicativo em que personagem deixou de ter posse do volume.">
+                    BIP (OUT)</th>
+                  <th class="align-top text-start">Fonte</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Alvo</b> <br> Distância, em km, entre o endereço do destinatário e o local da baixa.">
+                    Alvo</th>
+                  <th class="align-top text-end" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Posse</b> <br> Tempo de posse do personagem com o volume, calculo entre o BIP In e BIP Out.">
+                    Posse</th>
+                  <th class="align-top text-start" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Veredito</b> <br> Sentença aplicada à atividade">
+                    Veredito</th>
+                  <th class="align-top text-start" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Autorizante</b> <br> Agente de análise e tratamento das ocorrências.">
+                    Autorizante</th>
+                  <th class="align-top text-start" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Expedidor / Recebedor</b> <br> Nome da persona que envia ou recebe o volume.">Exp
+                    / Rcb
+                  </th>
+                  <!-- <th class="align-top text-start" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-html="true"
+                    data-bs-title="<b>Personagem</b> <br> Agente de análise e tratamento das ocorrências">
+                    Personagem</th> -->
+                  <th><span
+                      class="material-symbols-rounded icone-localizacao fs-6 text-center d-flex justify-content-center">pin_drop
+                  </th>
+                </tr><span>
+                  </tr>
+                  <!-- <tr>
+                <th class="text-end">6</th>
+                <th class="text-start">3</th>
+                <th class="text-end">6</th>
+                <th class="text-end">6</th>
+                <th class="text-start">-</th>
+                <th class="text-start">-</th>
+                <th class="text-start">6</th>
+                <th class="text-end">3</th>
+                <th class="text-start">3</th>
+                <th class="text-end">3</th>
+                <th class="text-end">9</th>
+                <th class="text-end">13</th>
+                <th class="text-start">6</th>
+                <th class="text-start">6</th>
+                <th class="text-end">0000</th>
+                <th class="text-end">-</th>
+                <th class="text-end">000</th>
+                <th class="text-end">-</th>
+                <th class="text-end">-</th>
+                <th class="text-end">23:10</th>
+                <th class="text-start">3</th>
+                <th class="text-start">1</th>
+                <th class="text-start">3</th>
+                <th class="text-start">4</th>
+              </tr> -->
+              </thead>
+              <tbody>
+                <tr id="tabelaLista"></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab" tabindex="0">...
+      </div>
+      <div class="tab-pane fade" id="nav-contact" role="tabpanel" aria-labelledby="nav-contact-tab" tabindex="0">...
+      </div>
+      <div class="tab-pane fade" id="nav-disabled" role="tabpanel" aria-labelledby="nav-disabled-tab" tabindex="0">...
+      </div>
+    </div>
+  </div>
+
+  <!-- ITINERARIO -->
+  <button class="btn collapsible justify-content-between d-flex mt-3 align-items-center collapsible-itinerario" type="button" data-bs-toggle="collapse"
+    data-bs-target="#itinerario" aria-expanded="false" aria-controls="itinerario">
+    <div class="w-25 d-flex justify-content-start align-items-center gap-1">
+      <span class="text-wrapper align-middle">ITINERÁRIO</span>
+      <span class="div align-middle">(Execução)</span>
+    </div>
+    <nav style="--bs-breadcrumb-divider: '•'" aria-label="breadcrumb"
+      class="w-25 d-flex justify-content-center align-items-center gap-1">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><span>Deslocando</span></li>
+        <li class="breadcrumb-item active"><span>Finalizado</span></li>
+      </ol>
+    </nav>
+    <div class="pedido-compra w-25 d-flex justify-content-end align-items-center gap-1">
+      <span class="text-wrapper-3 align-middle">Desempenho 0%</span>
+      <span class="text-wrapper-4 align-middle">|</span>
+      <span class="text-wrapper-5 align-middle">Fora do Prazo <b>0%</b></span>
+      <span class="material-symbols-rounded align-middle collapsible-icon">
+        keyboard_arrow_up
+      </span>
+    </div>
+  </button>
+
+  <div class="collapse show mt-3 itinerario" id="itinerario">
+    <div class="d-block w-100">
+      <div class="d-flex gap-2">
+        <div class="frame card card-custom p-3">
+          <div class="">
+            <div class="dados-gerais">Iniciado (Origem)</div>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Data</span>
+            <span class="hub">16/09/2024</span>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Hora</span>
+            <span class="hub">07:58:59</span>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Local de Origem</span>
+            <a class="hub" href="#">POAZ-RS</a>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Placa</span>
+            <span class="hub">-</span>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Ponto de Partida</span>
+            <a class="hub" href="#">Endereço Completo</a>
+          </div>
+        </div>
+
+        <div class="frame card card-custom p-3 flex-fill gap-1">
+          <div class="linha-apontamento d-flex justify-content-between">
+            <div class="titulo">
+              <div class="dados-gerais">Atividade na Parada</div>
+            </div>
+            <div class="d-flex justify-content-between gap-2">
+              <div>
+                <span>Paradas:</span>
+                <span>9</span>
+              </div>
+              <div>
+                <span>Locais:</span>
+                <span>9</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-100 overflow-auto">
+            <table class="tabela-atividade table table-sm table-bordered rounded" id="tabelaAtividade">
+              <thead>
+                <tr>
+                  <th></th>
+                  <th class="text-end">Seq.</th>
+                  <th class="text-start">Atividade</th>
+                  <th class="text-end">DC</th>
+                  <th class="text-start">Visita</th>
+                  <th class="text-end">CEP</th>
+                  <th class="text-start">Logradouro</th>
+                  <th class="text-end">Nº</th>
+                  <th class="text-start">Bairro</th>
+                  <th class="text-start">Complemento</th>
+                  <th class="text-start">Cidade</th>
+                  <th class="text-start">UF</th>
+                  <th class="text-start">País</th>
+                  <th class="text-center">Paradas</th>
+                  <th class="text-end">km (Paradas)</th>
+                  <th class="text-end">Tempo (Paradas)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr id="atividade">
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="frame card card-custom p-3">
+          <div class="">
+            <div class="dados-gerais">Finalizado (Destino)</div>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Data</span>
+            <span class="hub">16/09/2024</span>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Hora</span>
+            <span class="hub">07:58:59</span>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Local de Destino</span>
+            <a class="hub" href="#">POAZ-RS</a>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Placa</span>
+            <span class="hub">-</span>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Ponto de Chegada</span>
+            <a class="hub" href="#">Endereço Completo</a>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Conferente</span>
+            <span class="hub">-</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex mt-3 gap-2">
+        <div class="frame frame-tabela card card-custom p-3 flex-fill gap-1">
+          <div class="linha-apontamento d-flex justify-content-between">
+            <div class="titulo">
+              <div class="dados-gerais">Parada Não Programada</div>
+            </div>
+            <div class="d-flex justify-content-between gap-2">
+              <div>
+                <span>Paradas:</span>
+                <span>9</span>
+              </div>
+              <div>
+                <span>Locais:</span>
+                <span>9</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="w-100 overflow-auto">
+            <table class="tabela-atividade table table-sm table-bordered rounded" id="tabelaAtividade">
+              <thead>
+                <tr>
+                  <th class="text-start"></th>
+                  <th class="text-end">ID Endereço</th>
+                  <th class="text-start">Tipo Parada</th>
+                  <th class="text-start">Lat e Long</th>
+                  <th class="text-start">CEP</th>
+                  <th class="text-start" style="min-width: 100px; min-height: 300px;">Logradouro</th>
+                  <th class="text-end">Nº</th>
+                  <th class="text-start">Bairro</th>
+                  <th class="text-start">Complemento</th>
+                  <th class="text-start">Cidade</th>
+                  <th class="text-start">UF</th>
+                  <th class="text-start">País</th>
+                  <th class="text-end">Check In</th>
+                  <th class="text-end">Check Out</th>
+                  <th class="text-end">Alvo (Tempo)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr id="paradaNaoProgramada">
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="frame card card-custom p-3">
+          <div class="paradas">
+            <span class="descricao">Tempo Itinierário Total</span>
+            <span class="hub">10:00:00</span>
+          </div>
+          <div class="paradas">
+            <span class="descricao">Tempo Parada Total</span>
+            <span class="hub">02:00:59</span>
+          </div>
+          <div class="paradas">
+            <span class="descricao">km Itinerário Total</span>
+            <span class="hub">1.280</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ROTA -->
+  <button class="btn collapsible justify-content-between d-flex mt-3 align-items-center collapsible-rota" type="button" data-bs-toggle="collapse" data-bs-target="#rota"
+    aria-expanded="false" aria-controls="rota">
+    <span>
+      <span class="text-wrapper">ROTA</span>
+    </span>
+    <span class="pedido-compra w-25 d-flex justify-content-end align-items-center gap-1">
+      <span class="text-wrapper-3 align-middle">24/09/24 07:58:59</span>
+      <span class="text-wrapper-4 align-middle">|</span>
+      <span class="text-wrapper-5 align-middle">Print Itinerário</span>
+      <span class="material-symbols-rounded align-middle collapsible-icon">
+        keyboard_arrow_up
+      </span>
+    </span>
+  </button>
+
+  <div class="collapse show mt-3" id="rota">
+    <div class="card card-custom p-3">
+      <img class="img-rotas" src="./img/Qrota.png" alt="" srcset="">
+    </div>
+  </div>
+
+  <!-- COMENTARIOS -->
+  <button class="btn collapsible justify-content-between d-flex mt-3 align-items-center collapsible-comentarios" type="button" data-bs-toggle="collapse"
+    data-bs-target="#comentario" aria-expanded="false" aria-controls="comentario">
+    <span>
+      <span class="text-wrapper">COMENTÁRIOS</span>
+    </span>
+    <span class="material-symbols-rounded align-middle collapsible-icon">
+      keyboard_arrow_up
+    </span>
+  </button>
+
+  <div class="collapse show mt-3 mb-3" id="comentario">
+    <div id="comentarios" class="div-comentario card card-custom"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
